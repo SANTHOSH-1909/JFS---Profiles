@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: configuation
+
+  profiles:
+    active: prod
+
